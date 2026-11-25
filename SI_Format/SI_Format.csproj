@@ -28,15 +28,11 @@
 	<PackageReleaseNotes>Version 1.2.1 is packaged for .Net8, .Net9,.Net10 or .Net11 supporting both SI 
 	    and IEC formats. This version uses just two functions Parse and Format. 
 	</PackageReleaseNotes>
-    <DocumentationFile>C:\Users\Conor O'Brien\source\repos\SI_Format\SI_Format\SI_Format.xml</DocumentationFile>
+    <DocumentationFile>$HOME\source\repos\SI_Format\SI_Format\SI_Format.xml</DocumentationFile>
     <IncludeSymbols>True</IncludeSymbols>
     <BaseOutputPath>bin\</BaseOutputPath>
     <Title>SI_Format</Title>
     <PackageReadmeFile>readme.md</PackageReadmeFile>
-  </PropertyGroup>
-
-  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
-    <DocumentationFile>C:\Users\Conor\source\repos\SI_Format\SI_Format\SI_Format.xml</DocumentationFile>	 
   </PropertyGroup>
 
   <PropertyGroup Condition="'$(Configuration)|$(TargetFramework)|$(Platform)'=='Release|netstandard2.0|AnyCPU'">
