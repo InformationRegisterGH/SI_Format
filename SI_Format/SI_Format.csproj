@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFrameworks>net8.0;net9.0;net10.0</TargetFrameworks>
+    <TargetFrameworks>net8.0;net9.0;net10.0;net11.0</TargetFrameworks>
     <RootNamespace>InfoReg</RootNamespace>
     <AssemblyName>SI_Format</AssemblyName>
     <Authors>Information Register Limited</Authors>
@@ -18,17 +18,17 @@
     <PackageLicenseFile>license.txt</PackageLicenseFile>
     <RepositoryUrl>https://github.com/InformationRegisterGH/SI_Format</RepositoryUrl>
     <RepositoryType>github</RepositoryType>
-    <Version>1.2.0</Version>
+    <Version>1.2.1</Version>
     <FileVersion>1.1.0.0</FileVersion>
     <SignAssembly>False</SignAssembly>
     <DelaySign>True</DelaySign>
     <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
     <EnableNETAnalyzers>true</EnableNETAnalyzers>
     <GenerateDocumentationFile>True</GenerateDocumentationFile>
-	<PackageReleaseNotes>Version 1.2 is packaged for .Net8, .Net9 or .Net10 supporting both SI and IEC formats.
-This version uses just two functions Parse and Format.
+	<PackageReleaseNotes>Version 1.2.1 is packaged for .Net8, .Net9,.Net10 or .Net11 supporting both SI 
+	    and IEC formats. This version uses just two functions Parse and Format. 
 	</PackageReleaseNotes>
-    <DocumentationFile>C:\Users\Conor\source\repos\SI_Format\SI_Format\SI_Format.xml</DocumentationFile>
+    <DocumentationFile>C:\Users\Conor O'Brien\source\repos\SI_Format\SI_Format\SI_Format.xml</DocumentationFile>
     <IncludeSymbols>True</IncludeSymbols>
     <BaseOutputPath>bin\</BaseOutputPath>
     <Title>SI_Format</Title>

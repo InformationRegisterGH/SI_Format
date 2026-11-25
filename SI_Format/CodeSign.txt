@@ -1,6 +1,10 @@
 
-dotnet nuget sign SI_Format\bin\Release\SI_Format.1.2.0.nupkg --certificate-subject-name "Information Register Limited" --timestamper http://time.certum.pl
+dotnet nuget sign SI_Format\bin\Release\SI_Format.1.2.1.nupkg --certificate-subject-name "Information Register Limited" --timestamper http://time.certum.pl
 
-nuget push SI_Format\bin\Release\SI_Format.1.2.0.nupkg -Source github -apikey ________________
+# In the event of errors, you can use the following command to overwrite the existing signature and get detailed progress information:
+dotnet nuget sign SI_Format\bin\Release\SI_Format.1.2.1.nupkg --certificate-subject-name "Information Register Limited" --timestamper http://time.certum.pl --verbosity detailed --overwrite
 
-copy SI_Format\bin\Release\SI_Format.1.2.0.nupkg \\IRNAS\IRNASShare\NugetPackages
+
+nuget push SI_Format\bin\Release\SI_Format.1.2.1.nupkg -Source github -apikey ________________
+
+copy SI_Format\bin\Release\SI_Format.1.2.1.nupkg \\IRNAS\IRNASShare\NugetPackages
