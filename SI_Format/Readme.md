@@ -16,7 +16,7 @@ InfoReg.Physical_Constants.LightSpeed. These are described at the end of this fi
 
 ### Supported Platforms
 
-SI_Format is built for .net8.0, .net9.0, and .net10.0 runtime environments.
+SI_Format version 1.2.1is built for .net8.0, .net9.0, .net10.0, and .net11.0 runtime environments.
 
 The Visual Studio 2026 project files, C# source code, and unit tests are available
 on GitHub at:
