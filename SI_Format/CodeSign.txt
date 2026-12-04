@@ -3,9 +3,13 @@ dotnet nuget sign SI_Format\bin\Release\SI_Format.1.2.1.nupkg --certificate-subj
 
 # In the event of errors, you can use the following command to overwrite the existing signature and get detailed progress information:
 dotnet nuget sign SI_Format\bin\Release\SI_Format.1.2.1.nupkg --certificate-subject-name "Information Register Limited" --timestamper http://time.certum.pl --verbosity detailed --overwrite
+nuget sign SI_Format\bin\Release\SI_Format.1.2.1.nupkg -CertificateSubjectName "Information Register Limited" -Timestamper http://timestamp.digicert.com -overwrite
 
 # http://timestamper.digicert.com is another option for a timestamp server.
 
-nuget push SI_Format\bin\Release\SI_Format.1.2.1.nupkg -Source github -apikey ________________
+dotnet nuget push SI_Format\bin\Release\SI_Format.1.2.1.nupkg -s github -api-key (Get-ChildItem Env:GHPAT).Value
 
 copy SI_Format\bin\Release\SI_Format.1.2.1.nupkg \\IRNAS\IRNASShare\NugetPackages
+
+# Install NuGet with the following command:
+winget install -e --id Microsoft.NuGet
